@@ -130,7 +130,7 @@
 
 ### 코드로 넣기 (파일로 배포할 때)
 
-`yuhyeon-game/images/` 에 PNG 를 넣고 `index.html` 의 `캐릭터_그림` 에서 경로를 지정합니다.
+`docs/yuhyeon-game/images/` 에 PNG 를 넣고 `index.html` 의 `캐릭터_그림` 에서 경로를 지정합니다.
 게임 안에서 넣은 그림이 이 설정보다 우선해요.
 
 ### 표정 8종
