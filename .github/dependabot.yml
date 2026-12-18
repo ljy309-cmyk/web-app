@@ -2,6 +2,10 @@ version: 2
 updates:
   - package-ecosystem: "npm"
     directory: "/"
+    # Remove once the lint toolchain supports TypeScript 7.
+    ignore:
+      - dependency-name: "typescript"
+        versions: ["7.x"]
     schedule:
       interval: "weekly"
       day: "monday"
