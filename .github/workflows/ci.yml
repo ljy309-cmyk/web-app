@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version-file: ".nvmrc"
           cache: npm
       - run: npm ci --legacy-peer-deps
       - name: TypeScript 타입 체크
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version-file: ".nvmrc"
           cache: npm
       - run: npm ci --legacy-peer-deps
       - name: 테스트 + 커버리지 100%
@@ -49,7 +49,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version-file: ".nvmrc"
           cache: npm
       - run: npm ci --legacy-peer-deps
       - name: npm audit (high/critical, 프로덕션 의존성)
@@ -75,7 +75,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version-file: ".nvmrc"
           cache: npm
       - run: npm ci --legacy-peer-deps
       - name: 빌드
